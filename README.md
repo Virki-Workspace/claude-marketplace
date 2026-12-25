@@ -8,6 +8,5 @@ The originals of the skills are in our own Forgejo. This repository is a copy, s
 |---|---|---|
 | `working-memory` | `loaders/working-memory.md` | 2026-12-25.2 |
 | `writing-style` | `writing-style/SKILL.md` | 2026-12-25.1 |
-| `virki-connector-test` | none: a trial of 25-12-2026, not for use, to be removed | 2026-12-25.1 |
 
 Never put passwords, keys, tokens, personal data or internal rules in this repository.
