@@ -6,6 +6,13 @@
       "oauth": {
         "clientId": "claude-connector"
       }
+    },
+    "virki-proxmox": {
+      "type": "http",
+      "url": "https://mcp.virki.nl/mcp/proxmox",
+      "oauth": {
+        "clientId": "claude-connector"
+      }
     }
   }
 }
