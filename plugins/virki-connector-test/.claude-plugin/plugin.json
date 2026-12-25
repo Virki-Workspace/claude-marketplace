@@ -1,0 +1,6 @@
+{
+  "name": "virki-connector-test",
+  "description": "Trial, not for use: one workshop connector bundled in a plugin, to see whether Claude adds it with our sign-in client.",
+  "version": "2026.12.25-1",
+  "author": {"name": "Virki"}
+}

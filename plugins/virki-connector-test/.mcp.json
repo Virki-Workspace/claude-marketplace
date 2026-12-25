@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "virki-workshop": {
+      "type": "http",
+      "url": "https://mcp.virki.nl/mcp",
+      "oauth": {
+        "clientId": "claude-connector"
+      }
+    }
+  }
+}

@@ -12,6 +12,11 @@
       "name": "writing-style",
       "source": "./plugins/writing-style",
       "description": "How we write: the order of work for knowledge base pages and for texts that leave the house, with the workshop tool strip_ai_traces."
+    },
+    {
+      "name": "virki-connector-test",
+      "source": "./plugins/virki-connector-test",
+      "description": "Trial, not for use: one workshop connector bundled in a plugin, to see whether Claude adds it with our sign-in client."
     }
   ]
 }
