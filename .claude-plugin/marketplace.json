@@ -1,0 +1,12 @@
+{
+  "name": "virki",
+  "description": "Skills of the Virki team. The originals are in our own Forgejo (virki/skills); this repository is a copy for Claude accounts.",
+  "owner": {"name": "Virki"},
+  "plugins": [
+    {
+      "name": "writing-style",
+      "source": "./plugins/writing-style",
+      "description": "How we write: the order of work for knowledge base pages and for texts that leave the house, with the workshop tool strip_ai_traces."
+    }
+  ]
+}
