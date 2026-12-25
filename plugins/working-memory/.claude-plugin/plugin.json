@@ -1,6 +1,6 @@
 {
   "name": "working-memory",
   "description": "Our way of working: Claude reads the current rules from the workshop at the start of every work conversation and proposes to record decisions and actions in the knowledge base and Vikunja.",
-  "version": "2026.12.25-1",
+  "version": "2026.12.25-2",
   "author": {"name": "Virki"}
 }

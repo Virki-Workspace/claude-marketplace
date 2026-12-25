@@ -6,7 +6,7 @@ The originals of the skills are in our own Forgejo. This repository is a copy, s
 
 | Plugin | Original in Forgejo `virki/skills` | Version |
 |---|---|---|
-| `working-memory` | `loaders/working-memory.md` | 2026-12-25.1 |
+| `working-memory` | `loaders/working-memory.md` | 2026-12-25.2 |
 | `writing-style` | `writing-style/SKILL.md` | 2026-12-25.1 |
 
 Never put passwords, keys, tokens, personal data or internal rules in this repository.
