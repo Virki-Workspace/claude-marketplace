@@ -4,6 +4,11 @@
   "owner": {"name": "Virki"},
   "plugins": [
     {
+      "name": "working-memory",
+      "source": "./plugins/working-memory",
+      "description": "Our way of working: Claude reads the current rules from the workshop at the start of every work conversation and proposes to record decisions and actions in the knowledge base and Vikunja."
+    },
+    {
       "name": "writing-style",
       "source": "./plugins/writing-style",
       "description": "How we write: the order of work for knowledge base pages and for texts that leave the house, with the workshop tool strip_ai_traces."
